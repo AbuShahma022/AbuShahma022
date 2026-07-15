@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/banner.png" width="100%" alt="Md Abu Shahma Banner" />
+</p>
+
 # Hi there 👋, I'm Md Abu Shahma
 
 ### 💻 Full Stack Developer
